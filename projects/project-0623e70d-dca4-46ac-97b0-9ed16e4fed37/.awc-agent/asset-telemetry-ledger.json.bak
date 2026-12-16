@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "resources": {
+    "assets/models/model-cypher-warehouse": {
+      "assetType": "indoor",
+      "lastContentHash": "da6edde1016aea405c380399c20e369bc726990632b10f3884feeeacadf0890d",
+      "lastUri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAA0FVzQvNkm5lIURc4q4NuyqPGljWwcGlFOFI15EHEatg/hy02ip144pjdrndb.glb"
+    }
+  },
+  "hybridObjects": {}
+}

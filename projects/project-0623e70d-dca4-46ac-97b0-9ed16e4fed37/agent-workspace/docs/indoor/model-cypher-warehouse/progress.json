@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "project",
+  "resourceId": "model-cypher-warehouse",
+  "request": "轻量版地下 Cypher 现场仓库：室内净尺寸 24m(X) x 32m(Z) x 净高8.5m，入口完成面局部 Y=0，建筑几何中心在局部原点。工业仓库墙体（砖砌/混凝土+波纹钢板）、钢柱与桁架、工业顶棚含吊灯桁架与管线（不做实际灯光）、混凝土地坪、四周墙体闭合。北侧抬高0.8m舞台，进深约6m，东侧设可走台阶。西侧+3.6m观察夹层宽约4m，钢护栏约1.1m，钢楼梯从一层到夹层。南侧卷帘门洞口约6m x 5m，门体可辨识，停在开启状态，门外留前场。东墙后台防火门约1.0m x 2.2m，带门框与门扇。中央直径8m地面空地保持平整无障碍。结构完整、材质可用，不做过度装饰。不装配场景实例、不写Lua、不加灯光相机。",
+  "budgetSeconds": 1200,
+  "startedAt": 1797396682956,
+  "stageStartedAt": 1797397095976,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1797397036482,
+      "elapsedSeconds": 353.526,
+      "note": "设计与入口约定已保存：24x32x净高8.5，入口完成面Y=0，北=-Z，主体中心局部原点"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1797397080285,
+      "elapsedSeconds": 43.803,
+      "note": "围护、真实洞口、屋面桁架、舞台与台阶、夹层与钢梯、卷帘门与防火门源码完成；无渲染尺寸检查通过，中央R4无遮挡"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1797397095976,
+      "elapsedSeconds": 15.691,
+      "note": "区域、朝向、动线与留白已记录；无家具范围与支撑关系写入 regions.md"
+    }
+  ],
+  "revisions": []
+}

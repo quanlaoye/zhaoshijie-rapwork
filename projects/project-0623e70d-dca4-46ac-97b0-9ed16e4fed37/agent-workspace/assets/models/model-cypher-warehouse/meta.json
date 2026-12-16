@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "model-cypher-warehouse",
+  "displayName": "Cypher 现场仓库",
+  "summary": "可进入的工业仓库建筑：室内 24m x 32m、净高 8.5m，北侧 0.8m 抬高舞台与台阶，西侧 3.6m 观察夹层与钢梯，南侧 6x5m 开启卷帘门，东墙 1.0x2.2m 防火门，中央直径 8m 空地无障碍。",
+  "category": "indoor",
+  "nodeMergeBlacklist": ["CypherWarehouse/RollerDoor", "CypherWarehouse/FireDoor"]
+}

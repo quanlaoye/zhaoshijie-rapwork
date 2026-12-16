@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "newConversationDefaults": {
+    "generation": {
+      "topology": {
+        "provider": "douyin-3d",
+        "styleLora": "none"
+      },
+      "questionMode": "ask",
+      "deepProcessing": true
+    },
+    "routeMode": "best_effort",
+    "officialModelReasoning": {
+      "effort": "max"
+    }
+  },
+  "changedAt": 1797401562279
+}

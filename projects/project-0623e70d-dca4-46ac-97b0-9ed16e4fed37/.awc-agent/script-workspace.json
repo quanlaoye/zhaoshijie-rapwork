@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "phase": "ready",
+  "files": {
+    "scripts/client/index.lua": {
+      "sha256": "fccd12f575a84badf64ae0036988b88d6574300ff32589bfc08d914f9c34263b",
+      "scriptId": "04e86e1c-d4ea-4ba9-9513-a01531676cdc"
+    },
+    "scripts/client/official/anim/driver.lua": {
+      "sha256": "b82998e092ade72790b09cbf55acb72eddca2454a209b4f3cb5ba0018783e92b"
+    },
+    "scripts/client/official/anim/layer_fader.lua": {
+      "sha256": "c7a09fa209e4c1fa1ff1a244f3a3a9b25748952ed2e9f5687fdf987881e59074"
+    },
+    "scripts/client/official/anim/playback.lua": {
+      "sha256": "1aea5621292ac4ac7d64a1fd202df4f2abdace19faec687966b2feda95aaa552"
+    },
+    "scripts/client/official/anim/player_binding.lua": {
+      "sha256": "1f0eacd5b166e9b3f4a251c8e8ec4602af20f9ca78b49e7a551d7b58dc242c17"
+    },
+    "scripts/client/official/anim/session_state.lua": {
+      "sha256": "5bf20cfb21615aa1f13c57c35a55961db0da88489668238c88a9c404aaab06d1"
+    },
+    "scripts/client/official/core/logger.lua": {
+      "sha256": "89d79d801c9887bb1ec6335a35192ed960a026e3dc0df6299837b649517f0d6f"
+    },
+    "scripts/client/official/core/node_lookup.lua": {
+      "sha256": "62c10213881904b7fef2fd97f1cb92eff05bd6483a56e4a500789c2964bff835"
+    },
+    "scripts/client/official/core/runtime_scope.lua": {
+      "sha256": "b3f3301d854355ecad979483796fa9fe2df0c4b9e2d6af136f37dc0a64dc5cea"
+    },
+    "scripts/client/official/core/spawn_registry.lua": {
+      "sha256": "722f95acc15bab690b63bcfb51010bace1d57f6c23dfbda7d2cb47a79dd4f3d6"
+    },
+    "scripts/client/official/core/spawn.lua": {
+      "sha256": "766300ef9ecf4d247ba97958397b7f92f7f6ffe46b0b3006286080d9bb815814"
+    },
+    "scripts/client/official/effect/playback_backend.lua": {
+      "sha256": "40369d25044deb11b0cce6b21c6f03b83bb16a540ed442c67b1fd8cecfd25ceb"
+    },
+    "scripts/client/official/effect/playback_envelope.lua": {
+      "sha256": "afa5cb6377d9c79249c40c08ca0aea461f249b0454e3c2e6cd869a5cb23fd39b"
+    },
+    "scripts/client/official/effect/playback_utils.lua": {
+      "sha256": "0e00b4ce1af44c665d4ffbe9c38e033a0a5084ddd1b6427d0a6a951f3972a170"
+    },
+    "scripts/client/official/effect/playback.lua": {
+      "sha256": "8ee776ecb8b9343eefdc1b6304b74863fae3361cc0bf1b2e6969be062b41c7b1"
+    },
+    "scripts/client/official/geometry/containment.lua": {
+      "sha256": "0e083201f45081caa3ec578dc662adbd996038533aa0fb2ce3525ddd5f4f64a7"
+    },
+    "scripts/client/official/interaction/trigger.lua": {
+      "sha256": "9cb1f75f39695c23e35def010716b2b676afb1ef5beb62d45540d5a00b37952a"
+    },
+    "scripts/client/official/ui/animation.lua": {
+      "sha256": "9ef9e81f67a466e7172731ed7cc8f4d1e7105fc8a2c28723ae317f798235b357"
+    },
+    "scripts/client/official/ui/dialogue_session.lua": {
+      "sha256": "a6f26cb5893756f387740ba6071011efae5eeba0208512ec7a475d6c8ac50eb1"
+    },
+    "scripts/client/official/ui/dialogue_view.lua": {
+      "sha256": "3b6595cb97296824e9506b64ad84fa0dd3223bb6a445bb85fe8c7b407deec1b0"
+    },
+    "scripts/client/official/ui/layout.lua": {
+      "sha256": "6bd226451cd19d37ae136f79f46f65a0dbbc572a09cba79f9661d962a0ab6218"
+    },
+    "scripts/client/official/ui/sprites.lua": {
+      "sha256": "7c2ef046da0b7e8987de2e373ef4a1b3a1285f1e5069a04c1ae022cb70c7eb85"
+    },
+    "scripts/client/official/ui/states.lua": {
+      "sha256": "8f09a4c93e1d772ccb1b23f6a72443977f0d007bc55c95a60a0886774e28e894"
+    }
+  }
+}

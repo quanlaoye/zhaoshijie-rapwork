@@ -1,0 +1,34 @@
+# 造世界编辑器程序目录与安装包（不纳入版本管理，仅在本地保留）
+造世界编辑器/
+造世界编辑器.__awc_old/
+*.awc_old/
+
+# 依赖目录
+node_modules/
+
+# 构建缓存与临时文件
+.cache/
+.parcel-cache/
+.eslintcache
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
+
+# 安装包与可执行文件（超出 GitHub 单文件 100MB 上限，需改用 Git LFS 或 Release 附件存储）
+*.exe
+/ai-world-creator-*-setup.exe
+
+# 历史备份 bundle（仅本地保留）
+.history-backup.bundle
+
+# 造世界工程目录内的缓存 / 临时 / 日志内容，不作为工程资产入库
+projects/**/ai-sessions/
+projects/**/.animation-inspections/
+projects/**/.tmp/
+projects/**/debug/
+projects/**/temp-assets/
+projects/**/.awc-agent/conversations/
